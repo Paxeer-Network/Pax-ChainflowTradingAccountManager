@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE.md)
 [![codecov](https://codecov.io/gh/paxeer-network/account-manager/branch/main/graph/badge.svg)](https://codecov.io/gh/paxeer-network/account-manager)
 
-User authentication, profile management, wallet linking, KYC integration, and program enrollment for the ChainFlow PropDAO trading platform.
+User authentication, profile management, wallet linking, KYC integration, and program enrollment for the ChainFlow trading Engine.
 
 ## Table of Contents
 
