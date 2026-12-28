@@ -176,7 +176,7 @@ Content-Type: application/json
 {
   "wallet_address": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb",
   "signature": "0x...",
-  "message": "chainflow.com wants you to sign in..."
+  "message": "chainflowtrading.com wants you to sign in..."
 }
 ```
 

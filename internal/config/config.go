@@ -247,7 +247,7 @@ func setDefaults(v *viper.Viper) {
 	v.SetDefault("JWT_REFRESH_EXPIRY", "168h")
 
 	// SIWE defaults
-	v.SetDefault("SIWE_DOMAIN", "chainflow.com")
+	v.SetDefault("SIWE_DOMAIN", "chainflowtrading.com")
 	v.SetDefault("SIWE_NONCE_TTL", "10m")
 
 	// WebSocket defaults

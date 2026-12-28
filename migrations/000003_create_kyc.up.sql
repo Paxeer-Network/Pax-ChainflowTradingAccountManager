@@ -14,7 +14,7 @@ CREATE TABLE kyc_providers (
 
 -- Seed default KYC provider
 INSERT INTO kyc_providers (name, code, api_base_url) VALUES
-    ('ChainFlow Advanced User Protection', 'CF_AUP', 'https://kyc.chainflow.com/api');
+    ('ChainFlow Advanced User Protection', 'CF_AUP', 'https://kyc.invalid/api');
 
 -- KYC status enum
 CREATE TYPE kyc_status_enum AS ENUM (

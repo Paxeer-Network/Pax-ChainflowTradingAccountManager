@@ -31,7 +31,7 @@ func JSON(w http.ResponseWriter, r *http.Request, status int, data any) {
 
 // Error writes an RFC 7807 Problem Details error response
 func Error(w http.ResponseWriter, r *http.Request, status int, errorType string, detail string, errors map[string]any) {
-	problemType := "https://api.chainflow.com/problems/" + errorType
+	problemType := "https://api.chainflowtrading.com/problems/" + errorType
 
 	problem := ProblemDetails{
 		Type:     problemType,

@@ -108,7 +108,7 @@ All using `update_updated_at_column()` function:
 
 ### **kyc_providers** (1 row)
 ```sql
-('ChainFlow Advanced User Protection', 'CF_AUP', 'https://kyc.chainflow.com/api')
+('ChainFlow Advanced User Protection', 'CF_AUP', 'https://kyc.invalid/api')
 ```
 
 ### **prop_programs** (3 rows)
